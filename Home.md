@@ -2,6 +2,8 @@
 
 this app based on themoviedb.com API 
 
+***
+
 ##Tablet UX
  
 ###landscape 
@@ -10,5 +12,15 @@ this app based on themoviedb.com API
 ###portrait 
 ![portrait tablet UI](http://i.imgur.com/zVVVljM.png)
 
+***
+
 ##Phone UX 
 
+###The Movie List 
+![Movies List](http://i.imgur.com/CfZ3DnW.png)
+
+###One Movie Data while the device is online 
+![Movie data while the phone is online ](http://i.imgur.com/6aYuzFq.png)
+
+###one Movie Data while the device is offline
+![Movie data while the phone is offline ](http://i.imgur.com/alnuyrD.png)
