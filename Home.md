@@ -1,8 +1,11 @@
 #Welcome to the Movies ِAPP!
 
-this app based on themoviedb.com API 
 
-***
+
+> ###this app based on themoviedb.com API 
+> ###it works in both online and offline mode 
+
+
 
 ##Tablet UX
  
